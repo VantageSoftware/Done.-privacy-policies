@@ -78,12 +78,12 @@ Depending on where you live, you may have rights to:
 * Withdraw consent for permissions
 * Lodge a complaint with a supervisory authority (EEA/UK)
 California residents: You may have additional rights under the CCPA/CPRA. We do not sell personal information. To exercise rights, contact vantage.software@icloud.com.
-EEA/UK: You may contact us at the address above. Our representative (if required): [EU representative details].
+EEA/UK: You may contact us at the address above. 
 We will respond within timeframes required by law.
 12. Apple-specific disclosures
 * Data linked to you on-device is under your control via the App and iOS.
 * For App Privacy labels on the App Store, answer Apple’s questionnaire based on actual data practices at release (including any future analytics or cloud features).
 13. Changes to this Policy
-We may update this Policy from time to time. We will post the new version at [your privacy policy URL] and update the “Last updated” date. Material changes may be communicated in the App or on our website where required.
+We may update this Policy from time to time. We will post the new version at https://github.com/VantageSoftware/Done.-privacy-policies and update the “Last updated” date. Material changes may be communicated in the App or on our website where required.
 14. Contact
 Questions about this Policy: vantage.software@icloud.com
